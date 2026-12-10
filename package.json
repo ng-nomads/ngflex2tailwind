@@ -8,7 +8,7 @@
     "test": "node ./src/flex2tw.js "
   },
   "bin": {
-    "ngflex2tailwind": "./src/flex2tw.js"
+    "ngflex2tailwind": "src/flex2tw.js"
   },
   "keywords": [
     "Angular Flex Layout",
