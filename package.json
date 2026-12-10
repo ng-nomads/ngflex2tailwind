@@ -1,9 +1,9 @@
 {
-  "name": "@ngnomads/ngflex2tailwind",
-  "version": "3.0.5",
+  "name": "@ng-nomads/ngflex2tailwind",
+  "version": "3.0.6",
   "description": "Tool to Migrate from Angular Flex layout to Tailwind",
   "main": "migrate.js",
-  "homepage": "https://github.com/bharathmuppa/ngflex2tailwind/blob/main/README.md",
+  "homepage": "https://github.com/ng-nomads/ngflex2tailwind#readme",
   "scripts": {
     "test": "node ./src/flex2tw.js "
   },
@@ -26,5 +26,12 @@
     "cheerio": "^1.0.0-rc.12",
     "commander": "^11.0.0",
     "glob": "^10.3.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ng-nomads/ngflex2tailwind.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ng-nomads/ngflex2tailwind/issues"
   }
 }

@@ -5,9 +5,9 @@ As Angular flex layout is deprecated, This tool helps in migrating from flex lay
 
 # Usage
 
-- `npx @ngnomads/ngflex2tailwind` By Default it Starts executing from Current Directory and Sub Directoroes
-- `npx @ngnomads/ngflex2tailwind -r false` it Starts executing in Current Directory as you Switched off the Recursiveness
-- `npx @ngnomads/ngflex2tailwind -r false -p ./test` you can also specify the folder to migrate
+- `npx @ng-nomads/ngflex2tailwind` By Default it Starts executing from Current Directory and Sub Directoroes
+- `npx @ng-nomads/ngflex2tailwind -r false` it Starts executing in Current Directory as you Switched off the Recursiveness
+- `npx @ng-nomads/ngflex2tailwind -r false -p ./test` you can also specify the folder to migrate
 
 # Flexlayout to Tailwind Map
 
