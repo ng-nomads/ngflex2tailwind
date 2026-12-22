@@ -106,6 +106,6 @@ The tool skips `node_modules`. It reads only `.html` files.
 
 ## License
 
-ISC
+MIT
 
 Contributing: see the [GitHub repo](https://github.com/ng-nomads/ngflex2tailwind).

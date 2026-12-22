@@ -16,7 +16,7 @@
     "Tailwind"
   ],
   "author": "bharathmuppa",
-  "license": "ISC",
+  "license": "MIT",
   "publishConfig": {
     "access": "public"
   },
@@ -33,5 +33,8 @@
   },
   "bugs": {
     "url": "https://github.com/ng-nomads/ngflex2tailwind/issues"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
