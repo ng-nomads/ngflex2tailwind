@@ -9,7 +9,7 @@ const { parse } = require('@typescript-eslint/parser'); // Using @typescript-esl
 
 // Setup CLI tool using Commander
 program
-  .version('1.0.0')
+  .version(require('../package.json').version)
   .description('Tool to migrate Angular Flex layout to Tailwind CSS')
   .option('-p, --path <path>', 'Path to folder containing HTML files')
   .option('-r, --recursive [value]', 'Process sub-folders recursively', true)

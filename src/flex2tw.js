@@ -10,7 +10,7 @@
  *   node ./src/flex2tw.js -p <path-to-html-files> [-r true|false]
  *
  * Example:
- *   npx @ngnomads/tailwind2css projects
+ *   npx @ng-nomads/ngflex2tailwind -p src/app
  */
 
 const program = require('commander');
@@ -21,7 +21,7 @@ const { parse } = require('@typescript-eslint/parser'); // Advanced syntax parsi
 
 // Define the command-line interface using Commander.
 program
-  .version('1.0.0')
+  .version(require('../package.json').version)
   .description('Migration tool for Angular Flex layout to Tailwind CSS')
   .option('-p, --path <path>', 'Path to folder containing HTML files')
   .option('-r, --recursive [value]', 'Recursively process sub-folders', 'true')
