@@ -1,0 +1,42 @@
+out: Migration completed successfully.
+out: Processing completed
+out: Processing file: <ROOT>/input/a.html
+exit: 0
+=== input/a.html
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? 'start center' : 'end stretch' -->
+<div [ngClass]="[c ? 'flex justify-start items-center' : 'flex justify-end items-stretch']">1</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? 'center' : 'space-between center' -->
+<div [ngClass]="[c ? 'flex justify-center' : 'flex justify-between items-center']">2</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: (c) ? 'bogus' : 'space-around' -->
+<div [ngClass]="[c ? 'flex' : 'flex justify-around']">3</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? 'row' : 'column' -->
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? 'start center' : 'end center' -->
+<div [ngClass]="[c ? 'flex flex-row justify-start items-center' : 'flex flex-col justify-end items-center']">4 same cond</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? 'row' : 'column' -->
+
+<!-- TODO: Ngnomads:  Ternary migration: d ? 'start center' : 'end center' -->
+<div [ngClass]="[c ? 'flex flex-row' : 'flex flex-col']">5 other cond</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: (c) ? 'row' : 'column' -->
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? 'center' : 'start' -->
+<div [ngClass]="[c ? 'flex flex-row justify-center' : 'flex flex-col justify-start']">6 paren cond</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? '' : 'center' -->
+<div [ngClass]="[c ? 'flex' : 'flex justify-center']">7 empty</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: a.b ? 'center center' : 'start start' -->
+<div [ngClass]="[a.b ? 'flex justify-center items-center' : 'flex justify-start items-start']">8</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: x === 2 ? 'baseline' : 'stretch stretch' -->
+<div [ngClass]="[x === 2 ? 'flex justify-start' : 'flex justify-start items-stretch']">9</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: x ? 'center center' : 'start start' -->
+<div [ngClass]="[{'a': b}]">10 existing non-ternary ngClass</div>
+

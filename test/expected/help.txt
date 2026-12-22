@@ -1,0 +1,8 @@
+out:   -V, --version            output the version number
+out:   -h, --help               display help for command
+out:   -p, --path <path>        Path to folder containing HTML files
+out:   -r, --recursive [value]  Recursively process sub-folders (default: "true")
+out: Migration tool for Angular Flex layout to Tailwind CSS
+out: Options:
+out: Usage: flex2tw [options]
+exit: 0

@@ -1,0 +1,10 @@
+<div [fxFlex]="c ? '50%' : '100%'">1</div>
+<div [fxFlex]="c ? '100%' : '25%'">2</div>
+<div [fxFlex]="c ? 'auto' : 'none'">3</div>
+<div [fxFlex]="c ? 'grow' : '1 1 30%'">4</div>
+<div [fxFlex]="(c) ? '10px' : '20'">5</div>
+<div [fxLayout]="c ? 'row' : 'column'" [fxFlex]="c ? '50%' : '100%'">6 same cond</div>
+<div [fxLayout]="c ? 'row' : 'column'" [fxFlex]="d ? '50%' : '100%'">7 other cond</div>
+<div [fxLayout]="(c) ? 'row' : 'column'" [fxLayoutAlign]="c ? 'center' : 'start'" [fxFlex]="c ? '50%' : '100%'">8 all three</div>
+<div [fxFlex]="a.b ? '30%' : '70%'">9</div>
+<div [fxFlex]="c ? '' : '10%'">10</div>

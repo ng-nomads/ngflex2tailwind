@@ -1,0 +1,9 @@
+<div [fxLayout]="isRow ? 'row' : 'column'">a</div>
+<div [fxLayout]="(isRow) ? 'row wrap' : 'column wrap'">b</div>
+<div [fxLayout]="a.b?.c ? 'row-reverse' : 'column-reverse'">c</div>
+<div [fxLayout]="x === 1 ? 'row' : 'bogus'">d</div>
+<div [fxLayout]="isHorizontal ? 'row': 'column'">e</div>
+<div [fxLayout]="fn(a, 'b') ? 'wrap row' : 'wrap column'">f</div>
+<div [fxLayout]="a && b ? 'row' : 'column'">g</div>
+<div [fxLayout]="!flag ? 'row' : 'column'">h</div>
+<div [fxLayout]="vm.mode.type ? 'row' : 'column'">i</div>

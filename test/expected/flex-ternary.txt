@@ -1,0 +1,44 @@
+out: Migration completed successfully.
+out: Processing completed
+out: Processing file: <ROOT>/input/a.html
+exit: 0
+=== input/a.html
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? '50%' : '100%' -->
+<div [ngClass]="[c ? 'flex-[1_1_50%] box-border' : 'flex-[1_1_100%] box-border max-w-[100%]']">1</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? '100%' : '25%' -->
+<div [ngClass]="[c ? 'flex-[1_1_100%] box-border max-w-[100%]' : 'flex-[1_1_25%] box-border']">2</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? 'auto' : 'none' -->
+<div [ngClass]="[c ? 'flex-[1_1_auto] box-border' : 'flex-[0_0_auto] box-border']">3</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? 'grow' : '1 1 30%' -->
+<div [ngClass]="[c ? 'flex-[1_1_100%] box-border' : 'flex-[1_1_30%] box-border']">4</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: (c) ? '10px' : '20' -->
+<div [ngClass]="[c ? 'flex-[1_1_10px] box-border' : 'flex-[1_1_20%] box-border']">5</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? 'row' : 'column' -->
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? '50%' : '100%' -->
+<div [ngClass]="[c ? 'flex flex-row flex-[1_1_50%] box-border' : 'flex flex-col flex-[1_1_100%] box-border max-w-[100%]']">6 same cond</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? 'row' : 'column' -->
+
+<!-- TODO: Ngnomads:  Ternary migration: d ? '50%' : '100%' -->
+<div [ngClass]="[d ? 'flex-[1_1_50%] box-border' : 'flex-[1_1_100%] box-border max-w-[100%]']">7 other cond</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: (c) ? 'row' : 'column' -->
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? 'center' : 'start' -->
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? '50%' : '100%' -->
+<div [ngClass]="[c ? 'flex flex-row justify-center flex-[1_1_50%] box-border' : 'flex flex-col justify-start flex-[1_1_100%] box-border max-w-[100%]']">8 all three</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: a.b ? '30%' : '70%' -->
+<div [ngClass]="[a.b ? 'flex-[1_1_30%] box-border' : 'flex-[1_1_70%] box-border']">9</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? '' : '10%' -->
+<div [ngClass]="[c ? ' box-border' : 'flex-[1_1_10%] box-border']">10</div>
+

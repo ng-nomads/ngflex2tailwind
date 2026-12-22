@@ -1,0 +1,3 @@
+out: Migration completed successfully.
+out: Processing completed
+exit: 0

@@ -1,0 +1,28 @@
+out: Migration completed successfully.
+out: Processing completed
+out: Processing file: <ROOT>/input/a.html
+exit: 0
+=== input/a.html
+<div class="flex justify-start">1</div>
+<div class="flex justify-end">2</div>
+<div class="flex justify-center">3</div>
+<div class="flex justify-between">4</div>
+<div class="flex justify-around">5</div>
+<div class="flex justify-evenly">6</div>
+<div class="flex justify-start">7</div>
+<div class="flex justify-start">8</div>
+<div class="flex justify-start items-start">9</div>
+<div class="flex justify-end items-center">10</div>
+<div class="flex justify-center items-center">11</div>
+<div class="flex justify-between items-center">12</div>
+<div class="flex justify-around items-stretch">13</div>
+<div class="flex justify-evenly items-baseline">14</div>
+<div class="flex justify-center items-end">15</div>
+<div class="flex">16</div>
+<div class="flex justify-center">17</div>
+<div class="flex justify-center items-center">18</div>
+<div class="x flex justify-center items-start">19</div>
+<div class="flex justify-center items-center">20</div>
+<div class="flex flex-row justify-between items-center gap-[16px]">21</div>
+<div fxLayoutAlign.sm="start start" class="flex justify-center items-center">22</div>
+

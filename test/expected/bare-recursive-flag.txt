@@ -1,0 +1,13 @@
+out: Migration completed successfully.
+out: Processing completed
+out: Processing file: <ROOT>/input/top.html
+exit: 0
+=== input/notes.txt
+fxFlex in txt
+
+=== input/sub/in.html
+<div fxFlex="50%">sub</div>
+
+=== input/top.html
+<div class="flex flex-row">top</div>
+

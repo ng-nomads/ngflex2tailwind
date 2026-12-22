@@ -1,0 +1,33 @@
+out: Migration completed successfully.
+out: Processing completed
+out: Processing file: <ROOT>/input/a.html
+exit: 0
+=== input/a.html
+
+<!-- TODO: Ngnomads:  Ternary migration: isRow ? 'row' : 'column' -->
+<div [ngClass]="[isRow ? 'flex flex-row' : 'flex flex-col']">a</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: (isRow) ? 'row wrap' : 'column wrap' -->
+<div [ngClass]="[isRow ? 'flex flex-row flex-wrap' : 'flex flex-col flex-wrap']">b</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: a.b?.c ? 'row-reverse' : 'column-reverse' -->
+<div [ngClass]="[a.b?.c ? 'flex flex-row-reverse' : 'flex flex-col-reverse']">c</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: x === 1 ? 'row' : 'bogus' -->
+<div [ngClass]="[x === 1 ? 'flex flex-row' : 'flex']">d</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: isHorizontal ? 'row': 'column' -->
+<div [ngClass]="[isHorizontal ? 'flex flex-row' : 'flex flex-col']">e</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: fn(a, 'b') ? 'wrap row' : 'wrap column' -->
+<div [ngClass]="[fn(a, 'b') ? 'flex flex-row flex-wrap' : 'flex flex-col flex-wrap']">f</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: a && b ? 'row' : 'column' -->
+<div [ngClass]="[a && b ? 'flex flex-row' : 'flex flex-col']">g</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: !flag ? 'row' : 'column' -->
+<div [ngClass]="[!flag ? 'flex flex-row' : 'flex flex-col']">h</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: vm.mode.type ? 'row' : 'column' -->
+<div [ngClass]="[vm.mode.type ? 'flex flex-row' : 'flex flex-col']">i</div>
+

@@ -1,0 +1,34 @@
+out: Migration completed successfully.
+out: Processing completed
+out: Processing file: <ROOT>/input/a.html
+exit: 0
+=== input/a.html
+
+<!-- TODO: Ngnomads:  Check conversion below, compare with git diff -->
+<div class="w-full h-full min-w-full min-h-full box-border">1</div>
+
+<!-- TODO: Ngnomads:  Check conversion below, compare with git diff -->
+<div class="w-full h-full min-w-full min-h-full box-border">2</div>
+
+<!-- TODO: Ngnomads:  Check conversion below, compare with git diff -->
+<div class="w-full h-full min-w-full min-h-full box-border">3</div>
+
+<!-- TODO: Ngnomads:  Check conversion below, compare with git diff -->
+<div class="w-full h-full min-w-full min-h-full box-border">4</div>
+
+<!-- TODO: Ngnomads:  Check conversion below, compare with git diff -->
+<div class="flex flex-row justify-center items-center gap-[4px] flex-[1_1_auto] box-border w-full h-full min-w-full min-h-full">5 everything</div>
+<img src="a.png" alt="" class="flex-[1_1_50%] box-border" />
+<br class="flex flex-row" />
+
+<!-- TODO: Ngnomads:  Check conversion below, compare with git diff -->
+<hr class="w-full h-full min-w-full min-h-full box-border" />
+<input type="text" class="flex-[1_1_auto] box-border" />
+<link rel="x" href="y" />
+<meta charset="utf-8" />
+<area /><base /><col /><embed /><keygen /><param /><source /><track /><wbr />
+<p>text <b>bold</b></p>
+<!-- a comment fxFlex -->
+<div class="a  b flex-[1_1_10%] box-border" title="single &quot;quoted&quot;">multi
+line</div>
+

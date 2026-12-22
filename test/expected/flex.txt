@@ -1,0 +1,27 @@
+out: Migration completed successfully.
+out: Processing completed
+out: Processing file: <ROOT>/input/a.html
+exit: 0
+=== input/a.html
+<div class="flex-[1_1_auto] box-border">1</div>
+<div class="flex-[1_1_auto] box-border">2</div>
+<div class="flex-[1_1_30%] box-border">3</div>
+<div class="flex-[1_1_100%] box-border max-w-[100%]">4</div>
+<div class="flex-[1_1_auto] box-border">5</div>
+<div class="flex-[0_0_auto] box-border">6</div>
+<div class="flex-[1_1_100%] box-border">7</div>
+<div class="flex-[1_1_100%] box-border">8</div>
+<div class="flex-[1_1_50%] box-border">9</div>
+<div class="flex-[1_1_250px] box-border">10</div>
+<div class="flex-[1_1_20rem] box-border">11</div>
+<div class="flex-[1_1_30%] box-border">12</div>
+<div class="flex-[0_0_50px] box-border">13</div>
+<div class="flex-[1_1_auto] box-border">14</div>
+<div class="flex-[1_1_5%] box-border">15</div>
+<div class="flex-[2_2_2rem] box-border">16</div>
+<div class="flex-[1_1_30%] box-border">17 quoted</div>
+<div class="flex-[1_1_40%] box-border">18 bound</div>
+<div class="x flex-[1_1_100%] box-border max-w-[100%]">19</div>
+<div class="flex-[calc(100%_-_10px)%] box-border max-w-[100%]">20 calc</div>
+<div fxFlex.sm="50%" class="flex-[1_1_25%] box-border">21</div>
+

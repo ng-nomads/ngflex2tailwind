@@ -1,0 +1,35 @@
+out: Migration completed successfully.
+out: Processing completed
+out: Processing file: <ROOT>/input/a.html
+exit: 0
+=== input/a.html
+<div class="flex flex-row">r</div>
+<div class="flex flex-col">c</div>
+<div class="flex flex-row flex-wrap">rw</div>
+<div class="flex flex-row flex-wrap">wr</div>
+<div class="flex flex-col flex-wrap">cw</div>
+<div class="flex flex-col flex-wrap">wc</div>
+<div class="flex flex-row-reverse">rr</div>
+<div class="flex flex-col-reverse">cr</div>
+<div class="existing flex flex-row">has class</div>
+<div class="flex undefined">bound plain</div>
+<div class="flex undefined">unknown value</div>
+<div class="flex undefined justify-center">empty layout</div>
+
+<!-- TODO: Ngnomads:  Responsive API migration not handled -->
+<div fxLayout.sm="column" class="flex flex-row">sm</div>
+
+<!-- TODO: Ngnomads:  Responsive API migration not handled -->
+<div fxLayout.xs="column">xs</div>
+
+<!-- TODO: Ngnomads:  Responsive API migration not handled -->
+<div fxLayout.md="row">md</div>
+
+<!-- TODO: Ngnomads:  Responsive API migration not handled -->
+<div fxLayout.lg="row">lg</div>
+
+<!-- TODO: Ngnomads:  Responsive API migration not handled -->
+<div fxLayout.xl="row">xl</div>
+<div fxLayout.gt-sm="row">gt-sm not handled</div>
+<section class="flex flex-row"><div class="flex flex-col"><span>nested &amp; entity &nbsp; &lt;ok&gt;</span></div></section>
+

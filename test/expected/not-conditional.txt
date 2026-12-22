@@ -1,0 +1,7 @@
+out: Migration completed successfully.
+out: Processing file: <ROOT>/input/a.html
+err: Error processing templates: Error: Invalid ternary expression format
+exit: 0
+=== input/a.html
+<div [fxFlex]="x?.y">1</div>
+

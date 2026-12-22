@@ -1,0 +1,116 @@
+out: Migration completed successfully.
+out: Processing completed
+out: Processing file: <ROOT>/input/test-1.html
+out: Processing file: <ROOT>/input/test-2.html
+out: Processing file: <ROOT>/input/test-3.html
+out: Processing file: <ROOT>/input/test-4.html
+out: Processing file: <ROOT>/input/test-5.html
+exit: 0
+=== input/test-1.html
+<div class="flex flex-row justify-around items-center gap-[1rem]"></div>
+<div class="flex flex-col justify-around items-center gap-[1rem]"></div>
+<div class="flex flex-row justify-around items-center gap-[1rem]"></div>
+<div class="flex flex-row justify-around items-center gap-[1rem]">
+    <div class="flex-[1_1_auto] box-border"></div>
+    <div class="flex-[1_1_100%] box-border max-w-[100%]"></div>
+    <div class="flex-[1_1_auto] box-border"></div>
+    <div></div>
+    
+<!-- TODO: Ngnomads:  Check conversion below, compare with git diff -->
+<div class="w-full h-full min-w-full min-h-full box-border"></div>
+</div>
+
+<!-- TODO: Ngnomads:  Check conversion below, compare with git diff -->
+<div class="w-full h-full min-w-full min-h-full box-border"></div>
+<mat-button-toggle></mat-button-toggle>
+
+<!-- TODO: Ngnomads:  Responsive API migration not handled -->
+<div fxLayout.md="row" class="flex flex-col">
+    
+<!-- TODO: Ngnomads:  Ternary migration: obj1?.a ===10 ? '10rem' : 'auto' -->
+<div [ngClass]="[obj1?.a === 10 ? 'flex-[1_1_10rem] box-border' : 'flex-[1_1_auto] box-border']"></div>
+    
+<!-- TODO: Ngnomads:  Ternary migration: obj1?.a ===10 ? '10rem' : 'auto' -->
+<div [ngClass]="[obj1?.a === 10 ? 'flex-[1_1_10rem] box-border' : 'flex-[1_1_auto] box-border']"></div>
+    
+<!-- TODO: Ngnomads:  Ternary migration: obj1?.a ===10 ? 'space-around center' : 'start center' -->
+<div [ngClass]="[obj1?.a === 10 ? 'flex justify-around items-center' : 'flex justify-start items-center']"></div>
+    
+<!-- TODO: Ngnomads:  Ternary migration: obj1.a ===10 ? 'space-around center' : 'start center' -->
+<div [ngClass]="[obj1.a === 10 ? 'flex justify-around items-center' : 'flex justify-start items-center']"></div>
+    
+<!-- TODO: Ngnomads:  Ternary migration: obj1.a ===10 ? 'space-around center' : 'start center' -->
+<div [ngClass]="[{'classA': part?.a==10}]"></div>
+</div>
+<span></span>
+
+
+
+
+<!-- TODO: Ngnomads:  Responsive API migration not handled -->
+<div fxLayout.md="column" class="flex flex-row"></div>
+
+<img src="./non_existing_link.jpg" alt="" />
+=== input/test-2.html
+<div class="flex flex-col justify-start items-start gap-[0.6rem]">
+    
+<!-- TODO: Ngnomads:  Check conversion below, compare with git diff -->
+<span id="structure-attributes" class="flex flex-col justify-start items-start gap-[1rem] flex-[1_1_100%] box-border w-full h-full min-w-full min-h-full">
+
+        <span>Structure Attributes</span>
+        
+<!-- TODO: Ngnomads:  Check conversion below, compare with git diff -->
+<span class="flex flex-row flex-wrap justify-start items-start gap-[1.5rem] w-full h-full min-w-full min-h-full box-border">
+            <ng-container *ngFor="let structureData of structureBulkEditData">
+                <ng-container [ngTemplateOutlet]="structureData.type === 'Single Select' ? singleSelectRef : structureData.type === 'Multi Select' ? multiSelectRef : inputTextRef" [ngTemplateOutletContext]="{ $implicit: structureData }"></ng-container>
+            </ng-container>
+        </span>
+    </span>
+    
+<!-- TODO: Ngnomads:  Check conversion below, compare with git diff -->
+<span class="flex flex-row w-full h-full min-w-full min-h-full box-border">
+        
+<!-- TODO: Ngnomads:  Check conversion below, compare with git diff -->
+<mat-divider class="w-full h-full min-w-full min-h-full box-border"></mat-divider>
+    </span>
+    
+<!-- TODO: Ngnomads:  Check conversion below, compare with git diff -->
+<span id="commonAttributes-attributes" class="flex flex-col justify-start items-start gap-[1rem] flex-[1_1_100%] box-border w-full h-full min-w-full min-h-full">
+        <span>Common Attributes</span>
+        
+<!-- TODO: Ngnomads:  Check conversion below, compare with git diff -->
+<span class="flex flex-row flex-wrap justify-start items-start gap-[1.5rem] w-full h-full min-w-full min-h-full box-border">
+            <ng-container *ngFor="let commonAttributeData of commonAttributesBulkEditData">
+                <ng-container [ngTemplateOutlet]="commonAttributeData.type === 'Single Select'? singleSelectRef: commonAttributeData.type === 'Multi Select'? multiSelectRef: inputTextRef" [ngTemplateOutletContext]="{ $implicit: commonAttributeData }"></ng-container>
+            </ng-container>
+        </span>
+    </span>
+</div>
+
+=== input/test-3.html
+<div class="flex flex-row">
+    <span class="flex-[1_1_52%] box-border"></span>
+</div>
+=== input/test-4.html
+
+<!-- TODO: Ngnomads:  Ternary migration: (align?.toLowerCase() === 'vertical') ? 'column' : 'row' -->
+
+<!-- TODO: Ngnomads:  Ternary migration: (align?.toLowerCase() === 'vertical') ? '' : 'space-between center' -->
+
+<!-- TODO: Ngnomads:  Ternary migration: (align?.toLowerCase() === 'vertical') ? '100%' : 'auto' -->
+<div class="box-border" [ngClass]="[align?.toLowerCase() === 'vertical' ? 'flex flex-col flex-[1_1_100%] box-border max-w-[100%]' : 'flex flex-row justify-between items-center flex-[1_1_auto] box-border']">
+
+</div>
+
+
+
+=== input/test-5.html
+
+<!-- TODO: Ngnomads:  Ternary migration: isHorizantal ? 'row': 'column' -->
+<img src="./non_existing_link.jpg" alt="" [ngClass]="[isHorizantal ? 'flex flex-row' : 'flex flex-col']" />
+
+<!-- TODO: Ngnomads:  Ternary migration: isHorizantal ? 'row': 'column' -->
+<br [ngClass]="[isHorizantal ? 'flex flex-row' : 'flex flex-col']" />
+
+<!-- TODO: Ngnomads:  Ternary migration: isHorizantal ? 'row': 'column' -->
+<input type="text" [ngClass]="[isHorizantal ? 'flex flex-row' : 'flex flex-col']" />

@@ -1,0 +1,21 @@
+out: Migration completed successfully.
+out: Processing completed
+out: Processing file: <ROOT>/input/a.html
+exit: 0
+=== input/a.html
+<div class="gap-[16px]">1</div>
+<div class="gap-[1rem]">2</div>
+<div class="gap-[5%]">3</div>
+<div class="k gap-[10px]">4</div>
+<div class="gap-['8px']">5</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? '8px' : '16px' -->
+<div [ngClass]="[c ? 'gap-['8px']' : 'gap-['16px']']">6</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: c ? '8px grid' : '1rem grid' -->
+<div [ngClass]="[c ? 'gap-['8px]' : 'gap-['1rem]']">7</div>
+
+<!-- TODO: Ngnomads:  Ternary migration: (c) ? '8px' : '16px' -->
+<div [ngClass]="[c ? 'gap-['8px']' : 'gap-['16px']']">8 paren</div>
+<div class="gap-[0]">9</div>
+

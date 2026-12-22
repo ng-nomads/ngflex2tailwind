@@ -1,0 +1,7 @@
+out: Migration completed successfully.
+out: Processing completed
+out: Processing file: <ROOT>/input/a.html
+exit: 0
+=== input/a.html
+<div class="flex undefined">1</div>
+

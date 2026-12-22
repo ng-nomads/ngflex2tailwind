@@ -1,0 +1,11 @@
+out: Migration completed successfully.
+out: Processing completed
+out: Processing file: root.html
+out: Processing file: sub/s.html
+exit: 0
+=== root.html
+<div class="flex flex-col gap-[2px]">dp</div>
+
+=== sub/s.html
+<span class="flex-[1_1_auto] box-border">sub</span>
+

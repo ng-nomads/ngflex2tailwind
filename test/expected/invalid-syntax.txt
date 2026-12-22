@@ -1,0 +1,13 @@
+out: Migration completed successfully.
+out: Processing file: <ROOT>/input/a.html
+err:     end: { line: 1, column: 5, offset: 5 }
+err:     start: { line: 1, column: 5, offset: 5 },
+err:   fileName: '<ROOT>/estree.ts',
+err:   location: {
+err:   }
+err: Error processing templates: TSError: ':' expected.
+err: }
+exit: 0
+=== input/a.html
+<div [fxLayout]="a ? b">1</div>
+

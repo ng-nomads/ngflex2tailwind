@@ -1,0 +1,18 @@
+out: Migration completed successfully.
+out: Processing completed
+out: Processing file: <ROOT>/input/a/b/deep.html
+out: Processing file: <ROOT>/input/node_modules/pkg/x.html
+out: Processing file: <ROOT>/input/top.html
+exit: 0
+=== input/a/b/deep.html
+<div class="flex-[1_1_50%] box-border">deep</div>
+
+=== input/node_modules/pkg/x.html
+<div class="flex-[1_1_50%] box-border">nm</div>
+
+=== input/notes.txt
+fxFlex in txt
+
+=== input/top.html
+<div class="flex flex-row">top</div>
+

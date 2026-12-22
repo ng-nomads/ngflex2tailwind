@@ -1,0 +1,10 @@
+<div [fxLayoutAlign]="c ? 'start center' : 'end stretch'">1</div>
+<div [fxLayoutAlign]="c ? 'center' : 'space-between center'">2</div>
+<div [fxLayoutAlign]="(c) ? 'bogus' : 'space-around'">3</div>
+<div [fxLayout]="c ? 'row' : 'column'" [fxLayoutAlign]="c ? 'start center' : 'end center'">4 same cond</div>
+<div [fxLayout]="c ? 'row' : 'column'" [fxLayoutAlign]="d ? 'start center' : 'end center'">5 other cond</div>
+<div [fxLayout]="(c) ? 'row' : 'column'" [fxLayoutAlign]="c ? 'center' : 'start'">6 paren cond</div>
+<div [fxLayoutAlign]="c ? '' : 'center'">7 empty</div>
+<div [fxLayoutAlign]="a.b ? 'center center' : 'start start'">8</div>
+<div [fxLayoutAlign]="x === 2 ? 'baseline' : 'stretch stretch'">9</div>
+<div [fxLayoutAlign]="x ? 'center center' : 'start start'" [ngClass]="{'a': b}">10 existing non-ternary ngClass</div>

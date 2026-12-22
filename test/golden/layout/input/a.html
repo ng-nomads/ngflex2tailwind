@@ -1,0 +1,19 @@
+<div fxLayout="row">r</div>
+<div fxLayout="column">c</div>
+<div fxLayout="row wrap">rw</div>
+<div fxLayout="wrap row">wr</div>
+<div fxLayout="column wrap">cw</div>
+<div fxLayout="wrap column">wc</div>
+<div fxLayout="row-reverse">rr</div>
+<div fxLayout="column-reverse">cr</div>
+<div fxLayout="row" class="existing">has class</div>
+<div [fxLayout]="'row'">bound plain</div>
+<div fxLayout="unknown">unknown value</div>
+<div fxLayout fxLayoutAlign="center">empty layout</div>
+<div fxLayout.sm="column" fxLayout="row">sm</div>
+<div fxLayout.xs="column">xs</div>
+<div fxLayout.md="row">md</div>
+<div fxLayout.lg="row">lg</div>
+<div fxLayout.xl="row">xl</div>
+<div fxLayout.gt-sm="row">gt-sm not handled</div>
+<section fxLayout="row"><div fxLayout="column"><span>nested &amp; entity &nbsp; &lt;ok&gt;</span></div></section>
