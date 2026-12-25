@@ -1,6 +1,6 @@
 {
   "name": "@ng-nomads/ngflex2tailwind",
-  "version": "3.0.10",
+  "version": "3.0.11",
   "description": "Tool to Migrate from Angular Flex layout to Tailwind",
   "main": "src/flex2tw.js",
   "homepage": "https://ngflex2tailwind.ngnomads.dev/",
